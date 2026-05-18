@@ -1,0 +1,17 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1779117622311,1856,HTTP Request,200,OK,CSV Testing 1-4,text,true,,1560,139,5,5,https://jsonplaceholder.typicode.com/posts/50,1856,0,1686
+1779117622500,1667,HTTP Request,200,OK,CSV Testing 1-5,text,true,,1471,140,5,5,https://jsonplaceholder.typicode.com/posts/100,1667,0,1497
+1779117622116,2051,HTTP Request,200,OK,CSV Testing 1-3,text,true,,1443,139,5,5,https://jsonplaceholder.typicode.com/posts/10,2051,0,1881
+1779117622115,2051,HTTP Request,404,Not Found,CSV Testing 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[404          ]]]
+
+****** comparison: [[[expected_code]]]
+
+/",1213,144,5,5,https://jsonplaceholder.typicode.com/posts/post_id,2051,0,1881
+1779117624286,175,HTTP Request,404,Not Found,CSV Testing 1-1,text,false,,1205,145,5,5,https://jsonplaceholder.typicode.com/posts//comments,175,0,0
+1779117624286,183,HTTP Request,200,OK,CSV Testing 1-5,text,true,,2698,149,4,4,https://jsonplaceholder.typicode.com/posts/100/comments,180,0,0
+1779117624286,183,HTTP Request,200,OK,CSV Testing 1-3,text,true,,2801,148,4,4,https://jsonplaceholder.typicode.com/posts/10/comments,180,0,0
+1779117624286,183,HTTP Request,200,OK,CSV Testing 1-4,text,true,,2834,148,4,4,https://jsonplaceholder.typicode.com/posts/50/comments,180,0,0
+1779117622116,2547,HTTP Request,200,OK,CSV Testing 1-2,text,true,,1515,138,1,1,https://jsonplaceholder.typicode.com/posts/1,2051,0,1881
+1779117624665,145,HTTP Request,200,OK,CSV Testing 1-2,text,true,,2726,147,1,1,https://jsonplaceholder.typicode.com/posts/1/comments,143,0,0
